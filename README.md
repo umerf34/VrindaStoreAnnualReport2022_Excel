@@ -30,3 +30,17 @@ Then I added two columns on the cleaned sheet:
 After that it was pivot tables. Sales vs orders by month, men vs women, order status, top 5 states, age vs gender, and channel. The dashboard has Month and Channel slicers.
 
 Most orders were delivered: 28,641 out of 31,047, about 92%. I left cancelled, returned and refunded rows in the sales totals.
+
+## What I found
+
+Women brought in about 64% of sales, ₹1,35,62,773. Men were about 36%, ₹76,13,604. The dashboard pie is 64 / 36. I had 65% written down earlier, which was rounded the wrong way.
+
+Adults aged 30-49 were half of sales, 50%. On the age vs gender chart, which counts orders rather than amount, adult women alone are about 35% of orders.
+
+Maharashtra ₹29,82,659, Karnataka ₹26,46,358 and Uttar Pradesh ₹21,04,659. Together that's about 36.5% of sales, not 35%. Telangana and Tamil Nadu come next.
+
+Amazon, Myntra and Flipkart were about 80% of orders and about 80% of sales. Amazon alone was around 35.5%.
+
+March was the best month, ₹19,28,793 from 2,819 orders. November was the weakest, ₹16,14,656. Sales were stronger in the first half and slid after August.
+
+If I had to pick one group for 2023, it would still be women aged 30-49, with spend on Amazon, Myntra and Flipkart, especially in those three states. That's a targeting note from this file, not a tested campaign.
